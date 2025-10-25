@@ -1,0 +1,99 @@
+.AddUser {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 50px;
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb, #fbc2eb);
+    background-size: 300% 300%;
+    animation: colorfulMove 10s ease infinite;
+    border-radius: 24px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    transition: all 0.3s ease;
+}
+
+@keyframes colorfulMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.AddUser:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.25);
+}
+
+.AddUser h1 {
+    text-align: center;
+    color: white;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.AddUser form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.AddUser form div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.AddUser input {
+    padding: 14px 18px;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.AddUser input:focus {
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(255,255,255,0.5), 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.AddUser button,
+.AddUser form input[type=submit] {
+    background: linear-gradient(135deg, #667eea, #764ba2, #6dd5fa, #2980b9);
+    background-size: 400% 400%;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    padding: 16px 0;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 25px rgba(102,166,255,0.5);
+    animation: buttonShift 6s ease infinite;
+    transition: all 0.3s ease;
+}
+
+@keyframes buttonShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.AddUser button:hover,
+.AddUser form input[type=submit]:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 35px rgba(102,166,255,0.7);
+}
+
+.AddUser button:active,
+.AddUser form input[type=submit]:active {
+    transform: scale(0.98);
+}
